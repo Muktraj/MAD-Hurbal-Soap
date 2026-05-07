@@ -6,8 +6,8 @@
     <section class="hero-section position-relative d-flex align-items-center min-vh-100 overflow-hidden">
       <div class="container position-relative z-2">
         <div class="row align-items-center">
-          <div class="col-lg-6 text-center text-lg-start fade-in-up">
-            <span class="badge bg-white text-primary px-3 py-2 rounded-pill mb-4 shadow-sm fw-bold">100% Organic & Handmade</span>
+          <div class="col-lg-6 text-center text-lg-start fade-in-up position-relative z-3">
+            <span class="badge bg-white text-primary px-3 py-2 rounded-pill mt-5 mb-4 shadow-sm fw-bold">100% Organic & Handmade</span>
             <h1 class="display-3 fw-bold mb-4" style="color: var(--primary-color);">
               Nature's Touch for<br/>Your Skin.
             </h1>
@@ -15,8 +15,7 @@
               Experience the luxury of pure, handcrafted herbal soaps. Crafted with love, infused with nature's finest ingredients.
             </p>
             <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
-              <a href="#products" class="btn btn-mad btn-lg px-5">Shop Now</a>
-              <a href="#about" class="btn btn-outline-mad btn-lg px-5">Our Story</a>
+              <button type="button" class="btn btn-mad btn-lg px-5 rounded-pill" data-bs-toggle="modal" data-bs-target="#contactModal">Shop Now</button>
             </div>
           </div>
           <div class="col-lg-6 mt-5 mt-lg-0 text-center fade-in-up delay-200">
@@ -62,8 +61,7 @@
               <div class="card-body text-center p-4">
                 <h4 class="fw-bold card-title mb-2" style="font-family: 'Playfair Display', serif; color: var(--primary-color);">{{ product.name }}</h4>
                 <p class="text-muted small mb-3">{{ product.desc }}</p>
-                <div class="d-flex justify-content-between align-items-center px-3">
-                  <span class="fs-4 fw-bold text-dark">₹{{ product.price }}</span>
+                <div class="d-flex justify-content-center align-items-center px-3">
                   <div class="text-warning">
                     <i class="bi bi-star-fill"></i>
                     <i class="bi bi-star-fill"></i>
@@ -112,46 +110,36 @@
                 <span class="fs-5 text-dark">Rich in essential oils and natural extracts</span>
               </li>
             </ul>
-            <button class="btn btn-mad btn-lg px-5 rounded-pill">Discover More</button>
+            <button type="button" class="btn btn-mad btn-lg px-5 rounded-pill" data-bs-toggle="modal" data-bs-target="#contactModal">Discover More</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="py-5 bg-white">
-      <div class="container py-5">
-        <div class="row text-center g-4">
-          <div class="col-md-4 fade-in-up delay-100">
-            <div class="p-4">
-              <div class="icon-circle bg-light text-primary mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px; border-radius: 50%;">
-                <i class="bi bi-truck fs-1"></i>
-              </div>
-              <h4 class="fw-bold">Free Shipping</h4>
-              <p class="text-muted">On all orders over ₹499 across India.</p>
-            </div>
+
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content border-0 rounded-4 shadow-lg p-3" style="background-color: var(--bg-color);">
+          <div class="modal-header border-0 pb-0">
+            <h4 class="modal-title fw-bold text-center w-100" id="contactModalLabel" style="color: var(--primary-color); font-family: 'Playfair Display', serif;">Connect With Us</h4>
+            <button type="button" class="btn-close position-absolute top-0 end-0 m-3 shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-          <div class="col-md-4 fade-in-up delay-200">
-            <div class="p-4">
-              <div class="icon-circle bg-light text-primary mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px; border-radius: 50%;">
-                <i class="bi bi-shield-check fs-1"></i>
-              </div>
-              <h4 class="fw-bold">Secure Payment</h4>
-              <p class="text-muted">100% secure payment gateways.</p>
-            </div>
-          </div>
-          <div class="col-md-4 fade-in-up delay-300">
-            <div class="p-4">
-              <div class="icon-circle bg-light text-primary mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px; border-radius: 50%;">
-                <i class="bi bi-arrow-return-left fs-1"></i>
-              </div>
-              <h4 class="fw-bold">Easy Returns</h4>
-              <p class="text-muted">7-day return policy for unused products.</p>
+          <div class="modal-body text-center pt-2 pb-4">
+            <p class="text-muted small mb-4">How would you like to reach out?</p>
+            <div class="d-flex flex-column gap-3 px-3">
+              <a href="https://wa.me/917228007501?text=Hello" target="_blank" class="btn btn-success btn-lg rounded-pill d-flex align-items-center justify-content-center gap-2 shadow-sm">
+                <i class="bi bi-whatsapp fs-5"></i> WhatsApp
+              </a>
+              <a href="tel:+917228007501" class="btn btn-mad btn-lg rounded-pill d-flex align-items-center justify-content-center gap-2 shadow-sm">
+                <i class="bi bi-telephone fs-5"></i> Call Us
+              </a>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
 
     <Footer />
   </div>

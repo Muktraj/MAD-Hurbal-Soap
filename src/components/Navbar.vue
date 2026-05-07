@@ -2,8 +2,11 @@
   <nav class="navbar navbar-expand-lg fixed-top glass-panel m-3">
     <div class="container">
       <router-link class="navbar-brand d-flex align-items-center" to="/">
-        <i class="bi bi-droplet-half text-primary fs-3 me-2"></i>
-        <span class="fw-bold fs-4" style="font-family: 'Playfair Display', serif; color: var(--primary-color);">MAD</span>
+        <img src="../assets/images/logo.jpeg" alt="MAD Logo" style="height: 45px; width: auto;" class="me-2">
+        <div class="d-flex flex-column justify-content-center">
+          <span class="fw-bold fs-4" style="font-family: 'Playfair Display', serif; color: var(--primary-color); line-height: 1;">MAD</span>
+          <span class="text-muted fw-semibold text-uppercase" style="font-size: 0.65rem; letter-spacing: 1px;">Hurbal Soap</span>
+        </div>
       </router-link>
       <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -20,14 +23,12 @@
             <a class="nav-link px-3 fw-semibold text-dark" href="#about">About</a>
           </li>
         </ul>
-        <div class="d-flex align-items-center">
-          <template v-if="isLoggedIn">
-            <span class="me-3 fw-bold text-primary">Hi, {{ userName }}</span>
-            <button @click="logout" class="btn btn-outline-mad btn-sm">Logout</button>
-          </template>
-          <template v-else>
-            <router-link class="btn btn-mad rounded-pill px-4" to="/register">Sign Up</router-link>
-          </template>
+        <div class="d-flex justify-content-center align-items-center mt-3 mt-lg-0 gap-3">
+          <a href="https://www.instagram.com/mad_hurbal_soap?utm_source=qr&igsh=MW0xYWViaW4yaHhrMw==" target="_blank" class="text-dark fs-5 social-icon" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.youtube.com/@your_youtube_channel/" target="_blank" class="text-dark fs-5 social-icon" title="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://wa.me/917228007501?text=Hello" target="_blank" class="text-dark fs-5 social-icon" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.facebook.com/your_facebook_page/" target="_blank" class="text-dark fs-5 social-icon" title="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="tel:+917228007501" class="text-dark fs-5 social-icon" title="Call Us"><i class="bi bi-telephone"></i></a>
         </div>
       </div>
     </div>
@@ -95,6 +96,15 @@ export default {
     &:hover::after {
       width: 80%;
     }
+  }
+}
+
+.social-icon {
+  transition: transform 0.3s ease, color 0.3s ease;
+  
+  &:hover {
+    transform: scale(1.1);
+    color: var(--primary-color) !important;
   }
 }
 </style>
